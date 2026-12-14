@@ -118,7 +118,7 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--line); align-se
 .job li { margin: .35rem 0; color: var(--muted); }
 .job li::marker { color: var(--accent); }
 
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.25rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 1.25rem; }
 .card {
   display: flex; flex-direction: column; gap: .7rem; padding: 1.4rem;
   background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
