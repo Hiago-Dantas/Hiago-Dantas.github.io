@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hiago Dantas · DBA & Engenheiro de Dados</title>
+  <meta name="description" content="Hiago Dantas: DBA SQL Server e engenheiro de dados. Performance tuning, Data Warehouse, ETL em Python e orquestração com Prefect.">
+  <meta property="og:title" content="Hiago Dantas · DBA & Engenheiro de Dados">
+  <meta property="og:description" content="SQL Server, Data Warehouse, Python e Prefect. Portfólio e projetos.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hiago-dantas.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1424'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' text-anchor='middle' fill='%235eead4'%3EHD%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply saved language/theme before paint to avoid a flash.
+    (function () {
+      var lang = localStorage.getItem("lang") || ((navigator.language || "pt").toLowerCase().startsWith("pt") ? "pt-BR" : "en");
+      var theme = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      document.documentElement.lang = lang;
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main"><span class="pt">Pular para o conteúdo</span><span class="en">Skip to content</span></a>
+
+  <header class="topbar">
+    <nav class="nav container" aria-label="Principal">
+      <a class="brand" href="#top">hiago<span class="accent">.dantas</span></a>
+      <ul class="nav-links">
+        <li><a href="#sobre"><span class="pt">sobre</span><span class="en">about</span></a></li>
+        <li><a href="#competencias"><span class="pt">competências</span><span class="en">skills</span></a></li>
+        <li><a href="#experiencia"><span class="pt">experiência</span><span class="en">experience</span></a></li>
+        <li><a href="#projetos"><span class="pt">projetos</span><span class="en">projects</span></a></li>
+        <li><a href="#contato"><span class="pt">contato</span><span class="en">contact</span></a></li>
+      </ul>
+      <div class="toggles">
+        <button class="toggle" id="lang-toggle" type="button" aria-label="Mudar idioma / Change language">
+          <span class="pt">EN</span><span class="en">PT</span>
+        </button>
+        <button class="toggle" id="theme-toggle" type="button" aria-label="Alternar tema / Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero container" id="top">
+      <div class="hero-text">
+        <p class="eyebrow mono">-- DBA · Data Engineer</p>
+        <h1>Hiago Dantas</h1>
+        <p class="role">
+          <span class="pt">DBA SQL Server &amp; Engenheiro de Dados</span>
+          <span class="en">SQL Server DBA &amp; Data Engineer</span>
+        </p>
+        <p class="lead">
+          <span class="pt">Cuido de bancos de ERP com vários terabytes e dos pipelines que transformam esses dados em informação para o negócio: performance, Data Warehouse, ETL em Python e automação.</span>
+          <span class="en">I take care of multi-terabyte ERP databases and the pipelines that turn their data into information for the business: performance, Data Warehouse, Python ETL and automation.</span>
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#projetos"><span class="pt">Ver projetos</span><span class="en">See projects</span></a>
+          <a class="btn" href="https://github.com/Hiago-Dantas" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="LINKEDIN_URL" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+
+      <figure class="console" aria-label="Consulta SQL decorativa">
+        <div class="console-bar"><span></span><span></span><span></span><em class="mono">query.sql</em></div>
+        <pre class="mono pt"><code><span class="kw">SELECT</span> nome, cargo, stack
+<span class="kw">FROM</span>   profissionais
+<span class="kw">WHERE</span>  nome = <span class="str">'Hiago Dantas'</span>;</code></pre>
+        <pre class="mono en"><code><span class="kw">SELECT</span> name, role, stack
+<span class="kw">FROM</span>   professionals
+<span class="kw">WHERE</span>  name = <span class="str">'Hiago Dantas'</span>;</code></pre>
+        <div class="grid-result mono" role="table">
+          <div class="row head" role="row"><span role="columnheader"><span class="pt">nome</span><span class="en">name</span></span><span role="columnheader"><span class="pt">cargo</span><span class="en">role</span></span><span role="columnheader">stack</span></div>
+          <div class="row" role="row"><span role="cell">Hiago Dantas</span><span role="cell">DBA / Data Eng.</span><span role="cell">SQL Server, Python, Prefect</span></div>
+        </div>
+        <p class="console-foot mono"><span class="pt">(1 linha afetada) · 4 leituras lógicas</span><span class="en">(1 row affected) · 4 logical reads</span></p>
+      </figure>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="results container" aria-label="Resultados">
+      <article class="metric">
+        <p class="metric-value mono">1,9 TB <span class="arrow">→</span> 0,4 TB</p>
+        <p><span class="pt">Compressão das maiores tabelas do ERP, sem parar a operação.</span><span class="en">Compression of the largest ERP tables, with no downtime.</span></p>
+      </article>
+      <article class="metric">
+        <p class="metric-value mono">3,6 TB <span class="arrow">→</span> <span class="pt">4 páginas</span><span class="en">4 pages</span></p>
+        <p><span class="pt">Leitura de uma consulta crítica depois de índice e reescrita.</span><span class="en">Reads of a critical query after indexing and a rewrite.</span></p>
+      </article>
+      <article class="metric">
+        <p class="metric-value mono"><span class="pt">horas</span><span class="en">hours</span> <span class="arrow">→</span> <span class="pt">minutos</span><span class="en">minutes</span></p>
+        <p><span class="pt">Cargas completas trocadas por incrementais, aliviando o ERP em produção.</span><span class="en">Full reloads replaced by incremental loads, easing load on the production ERP.</span></p>
+      </article>
+      <article class="metric">
+        <p class="metric-value mono">SSIS <span class="arrow">→</span> Python</p>
+        <p><span class="pt">ETL do Data Warehouse migrado com validação automática contra o legado.</span><span class="en">Data Warehouse ETL migrated with automated validation against the legacy output.</span></p>
+      </article>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section container" id="sobre">
+      <h2><span class="num mono">01</span><span class="pt">Sobre</span><span class="en">About</span></h2>
+      <div class="prose">
+        <p class="pt">Sou DBA e engenheiro de dados. Hoje sou responsável pelo SQL Server de um ERP TOTVS Protheus de cerca de 5 TB, usado por centenas de pessoas, pelo Data Warehouse corporativo e pelos pipelines que alimentam BI, controladoria e portais internos.</p>
+        <p class="en">I am a DBA and data engineer. Today I am responsible for the SQL Server behind a TOTVS Protheus ERP of about 5 TB used by hundreds of people, for the corporate Data Warehouse, and for the pipelines that feed BI, financial control and internal portals.</p>
+        <p class="pt">Gosto de problema que dá para medir: uma consulta que lê terabytes, uma carga que leva horas, um disco que enche todo mês. Trabalho com evidência antes de mudar, plano de rollback e documentação. Quando uma tarefa se repete, viro script, flow ou alerta.</p>
+        <p class="en">I like problems I can measure: a query reading terabytes, a load taking hours, a disk filling up every month. I collect evidence before changing anything, keep a rollback plan and write documentation. When a task repeats, I turn it into a script, a flow or an alert.</p>
+        <p class="pt">Também uso IA no dia a dia para acelerar diagnóstico, revisão de código e documentação, sempre validando o resultado.</p>
+        <p class="en">I also use AI every day to speed up diagnosis, code review and documentation, always validating the result.</p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section container" id="competencias">
+      <h2><span class="num mono">02</span><span class="pt">Competências</span><span class="en">Skills</span></h2>
+      <div class="skills">
+        <div class="skill-group">
+          <h3><span class="pt">Bancos de dados</span><span class="en">Databases</span></h3>
+          <ul class="tags">
+            <li>SQL Server 2014–2022</li><li>T-SQL</li><li>Performance tuning</li><li>Query Store</li>
+            <li><span class="pt">Índices e compressão</span><span class="en">Indexing &amp; compression</span></li>
+            <li><span class="pt">Backup e recuperação</span><span class="en">Backup &amp; recovery</span></li>
+            <li>PostgreSQL</li><li>Babelfish</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3><span class="pt">Engenharia de dados</span><span class="en">Data engineering</span></h3>
+          <ul class="tags">
+            <li>Python</li><li>pandas</li><li>ETL / ELT</li><li>Prefect 3</li>
+            <li><span class="pt">Migração de SSIS</span><span class="en">SSIS migration</span></li>
+            <li><span class="pt">Cargas incrementais</span><span class="en">Incremental loads</span></li>
+            <li>CDC</li><li>Data Warehouse</li>
+            <li><span class="pt">Modelagem dimensional</span><span class="en">Dimensional modeling</span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3><span class="pt">Nuvem e BI</span><span class="en">Cloud &amp; BI</span></h3>
+          <ul class="tags">
+            <li>BigQuery</li><li>Dataform</li>
+            <li><span class="pt">Arquitetura medalhão</span><span class="en">Medallion architecture</span></li>
+            <li>Power BI</li><li>Streamlit</li><li>FastAPI</li><li>Docker</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3><span class="pt">Infra e segurança</span><span class="en">Infra &amp; security</span></h3>
+          <ul class="tags">
+            <li>Windows Server</li><li>Linux</li><li>SQL Agent</li>
+            <li><span class="pt">Gestão de segredos</span><span class="en">Secrets management</span></li>
+            <li><span class="pt">Menor privilégio</span><span class="en">Least privilege</span></li>
+            <li><span class="pt">Resposta a incidentes</span><span class="en">Incident response</span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>ERP</h3>
+          <ul class="tags">
+            <li>TOTVS Protheus</li>
+            <li><span class="pt">Módulos financeiro e fiscal</span><span class="en">Finance &amp; tax modules</span></li>
+            <li><span class="pt">Integração de PDV</span><span class="en">POS integration</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section container" id="experiencia">
+      <h2><span class="num mono">03</span><span class="pt">Experiência</span><span class="en">Experience</span></h2>
+      <ol class="timeline">
+        <li class="job">
+          <div class="job-head">
+            <h3><span class="pt">DBA &amp; Engenheiro de Dados</span><span class="en">DBA &amp; Data Engineer</span></h3>
+            <p class="job-meta mono"><span class="pt">Varejo multi-filial · <!-- TODO: ano de início --> ANO – atual</span><span class="en">Multi-branch retail · <!-- TODO: start year --> YEAR – present</span></p>
+          </div>
+
+          <h4><span class="pt">Engenharia de dados</span><span class="en">Data engineering</span></h4>
+          <ul>
+            <li><span class="pt">Migrei o ETL do Data Warehouse de pacotes SSIS para Python, validando cada tabela contra o legado com um comparador automático antes do cutover.</span><span class="en">Migrated the Data Warehouse ETL from SSIS packages to Python, validating every table against the legacy output with an automated checker before the cutover.</span></li>
+            <li><span class="pt">Implantei orquestração com Prefect 3 (escolhido após comparar Airflow, Dagster e Kestra), com dezenas de flows, alertas de falha e de anomalia e monitor de atraso de carga.</span><span class="en">Set up orchestration with Prefect 3 (chosen after comparing Airflow, Dagster and Kestra): dozens of flows, failure and anomaly alerts, and a load-delay watchdog.</span></li>
+            <li><span class="pt">Troquei cargas completas por incrementais (watermark e reconciliação de exclusões): um processo que lia 1,6 TB por execução, quatro vezes ao dia, passou a ler só o que mudou.</span><span class="en">Replaced full reloads with incremental loads (watermark plus delete reconciliation): a process reading 1.6 TB per run, four times a day, now reads only what changed.</span></li>
+            <li><span class="pt">Corrigi problemas de integridade histórica no DW que afetavam dezenas de milhões de linhas.</span><span class="en">Fixed historical integrity issues in the DW affecting tens of millions of rows.</span></li>
+            <li><span class="pt">Construí uma DRE gerencial com portal web próprio, drill em três níveis e validação automática contra a contabilidade.</span><span class="en">Built a management P&amp;L (income statement) with its own web portal, three-level drill-down and automated validation against accounting.</span></li>
+            <li><span class="pt">Participei da arquitetura medalhão no BigQuery que serve de base para os projetos de IA.</span><span class="en">Took part in the BigQuery medallion architecture that underpins the company's AI projects.</span></li>
+          </ul>
+
+          <h4><span class="pt">Administração de banco</span><span class="en">Database administration</span></h4>
+          <ul>
+            <li><span class="pt">Administro o SQL Server do ERP (~5 TB, milhares de sessões): backup criptografado, CHECKDB em rodízio, índices, estatísticas, Query Store e alertas de bloqueio.</span><span class="en">Run the ERP's SQL Server (~5 TB, thousands of sessions): encrypted backups, rotating CHECKDB, indexes, statistics, Query Store and blocking alerts.</span></li>
+            <li><span class="pt">Apliquei compressão nas maiores tabelas, de ~1,9 TB para ~0,4 TB, sem parar a operação.</span><span class="en">Applied compression to the largest tables, from ~1.9 TB to ~0.4 TB, with no downtime.</span></li>
+            <li><span class="pt">Fiz tuning de consultas que liam terabytes; uma delas caiu de 3,6 TB para 4 páginas lidas.</span><span class="en">Tuned queries that read terabytes; one went from 3.6 TB to 4 pages read.</span></li>
+            <li><span class="pt">Conduzi a limpeza do ambiente em fases (índices, jobs e objetos sem uso), com evidência de uso e rollback documentado.</span><span class="en">Led a phased cleanup of unused indexes, jobs and objects, backed by usage evidence and a documented rollback.</span></li>
+            <li><span class="pt">Planejei atualizações (CUs) com runbook, ensaio em homologação e janela de manutenção.</span><span class="en">Planned cumulative updates with a runbook, a staging rehearsal and a maintenance window.</span></li>
+          </ul>
+
+          <h4><span class="pt">Segurança</span><span class="en">Security</span></h4>
+          <ul>
+            <li><span class="pt">Centralizei segredos em cofre, removi credenciais do código e apliquei menor privilégio aos logins de aplicação.</span><span class="en">Moved secrets to a vault, removed hardcoded credentials and applied least privilege to application logins.</span></li>
+            <li><span class="pt">Participei de resposta a incidente de segurança e do monitoramento posterior.</span><span class="en">Took part in a security incident response and the follow-up monitoring.</span></li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section container" id="projetos">
+      <h2><span class="num mono">04</span><span class="pt">Projetos</span><span class="en">Projects</span></h2>
+      <p class="section-intro">
+        <span class="pt">Projetos de estudo com dados fictícios, baseados em problemas reais que resolvo no trabalho. Código aberto, com testes e README em português e inglês.</span>
+        <span class="en">Study projects with fake data, based on real problems I solve at work. Open source, with tests and READMEs in Portuguese and English.</span>
+      </p>
+      <div class="cards">
+        <article class="card">
+          <p class="card-label mono">Python · Prefect</p>
+          <h3>incremental-etl-prefect</h3>
+          <p><span class="pt">Carga incremental de um sistema estilo ERP para um DW: watermark, janela de sobreposição para commits atrasados, reconciliação de exclusões por faixa de chave e alerta de volume anormal.</span><span class="en">Incremental load from an ERP-like system to a DW: watermark, an overlap window for late commits, delete reconciliation by key range, and an unusual-volume alert.</span></p>
+          <ul class="tags small"><li>Prefect 3</li><li>SQLAlchemy</li><li>PostgreSQL</li><li>pytest</li><li>Docker</li></ul>
+          <a class="card-link" href="https://github.com/Hiago-Dantas/incremental-etl-prefect" target="_blank" rel="noopener"><span class="pt">código e README</span><span class="en">code &amp; README</span> →</a>
+        </article>
+        <article class="card">
+          <p class="card-label mono">Python · <span class="pt">qualidade de dados</span><span class="en">data quality</span></p>
+          <h3>etl-parity-checker</h3>
+          <p><span class="pt">Compara a saída de um ETL legado com a nova, linha a linha: chaves faltando ou sobrando, duplicidades, diferenças por coluna e totais. Funciona como quality gate no CI.</span><span class="en">Compares a legacy ETL output with the new one, row by row: missing or extra keys, duplicates, per-column differences and totals. Works as a CI quality gate.</span></p>
+          <ul class="tags small"><li>pandas</li><li>SQLAlchemy</li><li>CLI</li><li>pytest</li></ul>
+          <a class="card-link" href="https://github.com/Hiago-Dantas/etl-parity-checker" target="_blank" rel="noopener"><span class="pt">código e README</span><span class="en">code &amp; README</span> →</a>
+        </article>
+        <article class="card">
+          <p class="card-label mono">T-SQL · DBA</p>
+          <h3>sqlserver-health-check</h3>
+          <p><span class="pt">Dez scripts somente leitura para diagnóstico de SQL Server (esperas, consultas pesadas, índices, conversão implícita, compressão, backup, CHECKDB) e um runner que gera relatório HTML.</span><span class="en">Ten read-only SQL Server diagnostic scripts (waits, heavy queries, indexes, implicit conversions, compression, backups, CHECKDB) and a runner that writes an HTML report.</span></p>
+          <ul class="tags small"><li>T-SQL</li><li>DMVs</li><li>Python</li><li>pyodbc</li></ul>
+          <a class="card-link" href="https://github.com/Hiago-Dantas/sqlserver-health-check" target="_blank" rel="noopener"><span class="pt">código e README</span><span class="en">code &amp; README</span> →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section container" id="formacao">
+      <h2><span class="num mono">05</span><span class="pt">Formação e idiomas</span><span class="en">Education &amp; languages</span></h2>
+      <ul class="plain">
+        <!-- TODO: graduação / pós / certificações -->
+        <li><strong>CURSO</strong> · INSTITUIÇÃO · ANO</li>
+        <li><strong><span class="pt">Português</span><span class="en">Portuguese</span></strong> · <span class="pt">nativo</span><span class="en">native</span></li>
+        <li><strong><span class="pt">Inglês</span><span class="en">English</span></strong> · <span class="pt">intermediário (leitura técnica fluente)</span><span class="en">intermediate (fluent technical reading)</span></li>
+      </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section container contact" id="contato">
+      <h2><span class="num mono">06</span><span class="pt">Contato</span><span class="en">Contact</span></h2>
+      <p class="lead">
+        <span class="pt">Aberto a conversar sobre bancos de dados, engenharia de dados e oportunidades.</span>
+        <span class="en">Happy to talk about databases, data engineering and opportunities.</span>
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:EMAIL_PESSOAL">EMAIL_PESSOAL</a>
+        <a class="btn" href="LINKEDIN_URL" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/Hiago-Dantas" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container mono">
+    <span>© <span id="year">2026</span> Hiago Dantas</span>
+    <a href="#top"><span class="pt">voltar ao topo ↑</span><span class="en">back to top ↑</span></a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
