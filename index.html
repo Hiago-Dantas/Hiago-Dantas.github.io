@@ -98,8 +98,8 @@
         <p><span class="pt">Compressão das maiores tabelas do ERP, sem parar a operação.</span><span class="en">Compression of the largest ERP tables, with no downtime.</span></p>
       </article>
       <article class="metric">
-        <p class="metric-value mono">3,6 TB <span class="arrow">→</span> <span class="pt">4 páginas</span><span class="en">4 pages</span></p>
-        <p><span class="pt">Leitura de uma consulta crítica depois de índice e reescrita.</span><span class="en">Reads of a critical query after indexing and a rewrite.</span></p>
+        <p class="metric-value mono"><span class="pt">1,5 GB</span><span class="en">1.5 GB</span> <span class="arrow">→</span> 32 KB</p>
+        <p><span class="pt">Leitura por execução de uma consulta crítica, com o índice certo.</span><span class="en">Data read per run by a critical query, with the right index.</span></p>
       </article>
       <article class="metric">
         <p class="metric-value mono"><span class="pt">horas</span><span class="en">hours</span> <span class="arrow">→</span> <span class="pt">minutos</span><span class="en">minutes</span></p>
@@ -231,7 +231,7 @@
           <ul>
             <li><span class="pt">Administro o SQL Server do ERP (~5 TB, milhares de sessões): backup criptografado, CHECKDB em rodízio, índices, estatísticas, Query Store e alertas de bloqueio.</span><span class="en">Run the ERP's SQL Server (~5 TB, thousands of sessions): encrypted backups, rotating CHECKDB, indexes, statistics, Query Store and blocking alerts.</span></li>
             <li><span class="pt">Apliquei compressão nas maiores tabelas, de ~1,9 TB para ~0,4 TB, sem parar a operação.</span><span class="en">Applied compression to the largest tables, from ~1.9 TB to ~0.4 TB, with no downtime.</span></li>
-            <li><span class="pt">Fiz tuning de consultas que liam terabytes: uma caiu de 3,6 TB para 4 páginas lidas; um join foi de 51 min para 73 s.</span><span class="en">Tuned queries that read terabytes: one went from 3.6 TB to 4 pages read; a join went from 51 min to 73 s.</span></li>
+            <li><span class="pt">Fiz tuning de consultas críticas: uma caiu de 1,5 GB para 32 KB lidos por execução; um join foi de 51 min para 73 s.</span><span class="en">Tuned critical queries: one went from 1.5 GB to 32 KB read per run; a join went from 51 min to 73 s.</span></li>
             <li><span class="pt">Conduzi a limpeza do ambiente em fases (índices, jobs e objetos sem uso), com evidência de uso e rollback documentado.</span><span class="en">Led a phased cleanup of unused indexes, jobs and objects, backed by usage evidence and a documented rollback.</span></li>
             <li><span class="pt">Planejei atualizações (CUs) com runbook, ensaio em homologação e janela de manutenção.</span><span class="en">Planned cumulative updates with a runbook, a staging rehearsal and a maintenance window.</span></li>
           </ul>
